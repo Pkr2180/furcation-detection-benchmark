@@ -22,7 +22,7 @@ Every number, table and figure in the paper is generated from the files in this 
 | `analyze.py`, `sensitivity.py` | Primary analysis and pre-registered sensitivity analyses |
 | `predictions/<model>/fold*_seed0.json.gz` | Per-image boxes, scores and labels for test, calibration and external images of every fold |
 | `res_final.json`, `sens_final.json`, `paper/stats_extra.json` | Aggregated results |
-| `paper/` | Scripts that build every figure, table and manuscript number (`numbers.json`), plus the number audit |
+| `paper/` | Scripts that build every figure, table and reported number (`numbers.json`) |
 | `tests/` | Unit tests for the metrics and the model |
 
 ## Data
