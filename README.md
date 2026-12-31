@@ -1,5 +1,15 @@
 # Furcation detection benchmark (leakage-safe, pre-registered)
 
+**Question.** How well can AI find furcation lesions on panoramic dental X-rays?
+
+**Answer.** Not well enough yet. The best of the detectors tested reached an average precision (AP@50) of only 0.220. The new model proposed here scored 0.100 and failed all four criteria set in advance, so its claim was withdrawn.
+
+![Furcation average precision with 95% confidence intervals for eight detectors, led by RT-DETR-L at 0.220](paper/figures/Figure3_primary_endpoint.png)
+
+*Average precision for furcation lesions, with 95% confidence intervals. A perfect detector would score 1.*
+
+[Project page](https://pkr2180.github.io/projects/furcation-detection-benchmark/) · [How to cite](CITATION.cff) · [More projects](https://pkr2180.github.io/projects/)
+
 Code, fold assignment, per-image predictions and result files for the position paper
 
 > **Automated furcation detection on panoramic radiographs is not yet solved: a position paper on leakage-safe evaluation, supported by a pre-registered benchmark**
