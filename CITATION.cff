@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+type: software
+title: "Furcation detection benchmark on panoramic radiographs"
+abstract: "A pre-registered benchmark of object detectors for furcation lesions. Near-duplicate images are kept in the same fold, so that test images do not leak into training. Code, fold assignment, per-image predictions and results are included."
+authors:
+  - family-names: Yadalam
+    given-names: Pradeep Kumar
+    orcid: "https://orcid.org/0000-0002-6653-4123"
+    affiliation: "Department of Periodontics, Saveetha Dental College and Hospitals, SIMATS, Chennai, India"
+license: MIT
+repository-code: "https://github.com/Pkr2180/furcation-detection-benchmark"
+url: "https://pkr2180.github.io/projects/furcation-detection-benchmark/"
+keywords:
+  - "furcation"
+  - "panoramic radiograph"
+  - "object detection"
+  - "YOLO"
+  - "DINOv2"
+  - "dental AI"
+  - "periodontics"
+  - "benchmark"
